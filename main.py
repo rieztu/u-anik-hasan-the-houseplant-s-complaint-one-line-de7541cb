@@ -1,4 +1,4 @@
-"""Seven days dry: the houseplant files its complaint in one line."""
+"""Seven days dry: the houseplant files its one-line complaint."""
 
 import os
 
@@ -15,7 +15,7 @@ def check_line(line):
     assert len(line.split()) <= LIMIT_WORDS
 
 
-# Write the complaint exactly as written: one line, no trailing newline.
+# Write the complaint exactly as written: a single line, no trailing newline.
 def main():
     check_line(ENTRY)
     folder = os.environ.get("OUTPUT_DIR", "/output")
